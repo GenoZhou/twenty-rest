@@ -1,6 +1,6 @@
 import Foundation
 import Testing
-@testable import twenty_rest
+@testable import twentyrest_mac
 
 @Suite("RestCycleController")
 @MainActor

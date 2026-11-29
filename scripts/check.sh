@@ -7,7 +7,7 @@ cd "$ROOT"
 "$ROOT/scripts/check-tests-have-expects.py"
 
 xcodebuild \
-  -scheme twenty-rest \
+  -scheme twentyrest-mac \
   -destination 'platform=macOS' \
   -quiet \
   test

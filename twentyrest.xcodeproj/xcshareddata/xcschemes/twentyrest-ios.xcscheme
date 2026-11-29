@@ -14,24 +14,10 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "000000000000000100000000"
-               BuildableName = "twenty-rest.app"
-               BlueprintName = "twenty-rest"
-               ReferencedContainer = "container:twenty-rest.xcodeproj">
-            </BuildableReference>
-         </BuildActionEntry>
-         <BuildActionEntry
-            buildForTesting = "YES"
-            buildForRunning = "NO"
-            buildForProfiling = "NO"
-            buildForArchiving = "NO"
-            buildForAnalyzing = "NO">
-            <BuildableReference
-               BuildableIdentifier = "primary"
-               BlueprintIdentifier = "B571188B308C860600F6853F"
-               BuildableName = "twenty-restTests.xctest"
-               BlueprintName = "twenty-restTests"
-               ReferencedContainer = "container:twenty-rest.xcodeproj">
+               BlueprintIdentifier = "B57118C0308D030B00F6853F"
+               BuildableName = "twentyrest-ios.app"
+               BlueprintName = "twentyrest-ios"
+               ReferencedContainer = "container:twentyrest.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -42,19 +28,6 @@
       selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
       shouldUseLaunchSchemeArgsEnv = "YES"
       shouldAutocreateTestPlan = "YES">
-      <Testables>
-         <TestableReference
-            skipped = "NO"
-            parallelizable = "YES">
-            <BuildableReference
-               BuildableIdentifier = "primary"
-               BlueprintIdentifier = "B571188B308C860600F6853F"
-               BuildableName = "twenty-restTests.xctest"
-               BlueprintName = "twenty-restTests"
-               ReferencedContainer = "container:twenty-rest.xcodeproj">
-            </BuildableReference>
-         </TestableReference>
-      </Testables>
    </TestAction>
    <LaunchAction
       buildConfiguration = "Debug"
@@ -70,10 +43,10 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "000000000000000100000000"
-            BuildableName = "twenty-rest.app"
-            BlueprintName = "twenty-rest"
-            ReferencedContainer = "container:twenty-rest.xcodeproj">
+            BlueprintIdentifier = "B57118C0308D030B00F6853F"
+            BuildableName = "twentyrest-ios.app"
+            BlueprintName = "twentyrest-ios"
+            ReferencedContainer = "container:twentyrest.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -87,10 +60,10 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "000000000000000100000000"
-            BuildableName = "twenty-rest.app"
-            BlueprintName = "twenty-rest"
-            ReferencedContainer = "container:twenty-rest.xcodeproj">
+            BlueprintIdentifier = "B57118C0308D030B00F6853F"
+            BuildableName = "twentyrest-ios.app"
+            BlueprintName = "twentyrest-ios"
+            ReferencedContainer = "container:twentyrest.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

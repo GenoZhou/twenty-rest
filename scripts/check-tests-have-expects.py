@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-TEST_ROOT = ROOT / "twenty-restTests"
+TEST_ROOT = ROOT / "twentyrest-macTests"
 
 FUNC_RE = re.compile(
     r"@Test(?:\([^)]*\))?\s*\n\s*func\s+(\w+)\s*\([^)]*\)\s*"
