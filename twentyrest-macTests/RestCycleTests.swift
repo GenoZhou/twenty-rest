@@ -1,5 +1,5 @@
 import Testing
-@testable import twenty_rest
+@testable import twentyrest_mac
 
 @Suite("RestCycle")
 struct RestCycleTests {
@@ -35,7 +35,7 @@ struct RestCycleTests {
         #expect(cycle.phase == .restAwaitingReturn)
         #expect(cycle.canReturn == true)
         #expect(cycle.remaining == .zero)
-        #expect(cycle.statusTitle == "超过 0:00")
+        #expect(cycle.statusTitle == "超过 0m00s")
     }
 
     @Test("Rest overtime counts up past the minimum")
@@ -46,7 +46,7 @@ struct RestCycleTests {
 
         #expect(cycle.phase == .restAwaitingReturn)
         #expect(cycle.remaining == .seconds(5))
-        #expect(cycle.statusTitle == "超过 0:05")
+        #expect(cycle.statusTitle == "超过 0m05s")
     }
 
     @Test("Return after minimum starts the next Work Interval")
@@ -153,7 +153,7 @@ struct RestCycleTests {
         #expect(cycle.remaining == .seconds(5))
         #expect(cycle.canReturn == true)
         #expect(cycle.shouldPresentRestPanel == true)
-        #expect(cycle.statusTitle == "超过 0:05")
+        #expect(cycle.statusTitle == "超过 0m05s")
     }
 
     @Test("Short unlock while already awaiting Return keeps Rest and re-presents panel")
@@ -178,16 +178,16 @@ struct RestCycleTests {
                 restMinimum: .seconds(20)
             )
         )
-        #expect(cycle.statusTitle == "2:05")
+        #expect(cycle.statusTitle == "2m05s")
 
         cycle.tick(by: .seconds(125))
-        #expect(cycle.statusTitle == "0:20")
+        #expect(cycle.statusTitle == "0m20s")
 
         cycle.tick(by: .seconds(20))
-        #expect(cycle.statusTitle == "超过 0:00")
+        #expect(cycle.statusTitle == "超过 0m00s")
 
         cycle.tick(by: .seconds(3))
-        #expect(cycle.statusTitle == "超过 0:03")
+        #expect(cycle.statusTitle == "超过 0m03s")
     }
 
     private func makeCycle() -> RestCycle {

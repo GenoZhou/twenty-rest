@@ -5,9 +5,6 @@ struct RestPanelView: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 16) {
-            Text("远眺休息")
-                .font(.title2.weight(.semibold))
-
             Text(instructionText)
                 .foregroundStyle(.secondary)
                 .fixedSize(horizontal: false, vertical: true)
@@ -16,13 +13,20 @@ struct RestPanelView: View {
                 .font(.system(.largeTitle, design: .rounded).monospacedDigit())
                 .frame(maxWidth: .infinity)
 
-            HStack {
-                Button("锁屏") {
+            HStack(spacing: 8) {
+                Button {
                     controller.lockScreen()
+                } label: {
+                    Text("锁屏")
+                        .frame(maxWidth: .infinity)
                 }
-                Spacer()
-                Button("休息好了") {
+                .buttonStyle(.bordered)
+
+                Button {
                     controller.markReturn()
+                } label: {
+                    Text("休息好了")
+                        .frame(maxWidth: .infinity)
                 }
                 .buttonStyle(.borderedProminent)
                 .disabled(!controller.canReturn)

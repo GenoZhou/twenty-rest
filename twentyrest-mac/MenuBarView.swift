@@ -11,11 +11,6 @@ struct MenuBarView: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
-            if controller.isInRest {
-                actionSection
-                Divider()
-            }
-
             HStack(spacing: 8) {
                 Picker("用眼", selection: $controller.workIntervalMinutes) {
                     ForEach(Self.workMinuteOptions, id: \.self) { minutes in
@@ -74,15 +69,6 @@ struct MenuBarView: View {
             launchAtLogin = LoginItemSettings.isEnabled
             snapToPresetOptions()
         }
-    }
-
-    @ViewBuilder
-    private var actionSection: some View {
-        Button("打开休息面板") {
-            controller.isRestPanelPresented = true
-        }
-        Button("休息好了") { controller.markReturn() }
-            .disabled(!controller.canReturn)
     }
 
     private func snapToPresetOptions() {
